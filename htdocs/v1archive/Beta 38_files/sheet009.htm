@@ -1,0 +1,479 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 11">
+<link id=Main-File rel=Main-File href="../Beta%2038.htm">
+<link rel=File-List href=filelist.xml>
+<link rel=Edit-Time-Data href=editdata.mso>
+<link rel=Stylesheet href=stylesheet.css>
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:1.0in .75in 1.0in .75in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;}
+-->
+</style>
+<![if !supportTabStrip]><script language="JavaScript">
+<!--
+function fnUpdateTabs()
+ {
+  if (parent.window.g_iIEVer>=4) {
+   if (parent.document.readyState=="complete"
+    && parent.frames['frTabs'].document.readyState=="complete")
+   parent.fnSetActiveSheet(8);
+  else
+   window.setTimeout("fnUpdateTabs();",150);
+ }
+}
+
+if (window.name!="frSheet")
+ window.location.replace("../Beta%2038.htm");
+else
+ fnUpdateTabs();
+//-->
+</script>
+<![endif]><!--[if gte mso 9]><xml>
+ <x:WorksheetOptions>
+  <x:CodeName>Sheet11</x:CodeName>
+  <x:Panes>
+   <x:Pane>
+    <x:Number>3</x:Number>
+    <x:ActiveCol>6</x:ActiveCol>
+   </x:Pane>
+  </x:Panes>
+  <x:ProtectContents>False</x:ProtectContents>
+  <x:ProtectObjects>False</x:ProtectObjects>
+  <x:ProtectScenarios>False</x:ProtectScenarios>
+ </x:WorksheetOptions>
+ <x:QueryTable>
+  <x:Name>24.75.104.48 tvsb3</x:Name>
+  <x:AutoFormatFont/>
+  <x:AutoFormatPattern/>
+  <x:QuerySource>
+   <x:QueryType>OLEDB</x:QueryType>
+   <x:CommandText>SELECT TOP 50 AttackeeName AS Pilot, SUM(CONVERT(int,      Points_Deducted)) AS [Damage Taken], COUNT(1)      AS [Hits Taken] FROM Attack_History WHERE CONVERT(int, Points_Deducted) &lt; 0 AND      AttackeeName NOT LIKE '%Decoy' AND </x:CommandText>
+   <x:CommandText>AttackeeName NOT IN (SELECT User_Name FROM Users WHERE Current_Level = 0) GROUP BY AttackeeName ORDER BY [Damage Taken]</x:CommandText>
+   <x:CommandType>SQL</x:CommandType>
+   <x:Maintain/>
+   <x:Connection>Provider=SQLOLEDB.1;Persist Security Info=True;User ID=tvsresults;Initial Catalog=tvsb3;Data Source=www.tvsgames.com;Use Procedure for Prepare=1;Auto Translate=True;Packet Size=4096;Workstation ID=GARETH;Use Encryption for Data=False;Tag with column collation when possible=False</x:Connection>
+   <x:SourceConnectionFile>C:\Documents and Settings\ecvej\My Documents\My Data Sources\24.75.104.48 tvsb3.odc</x:SourceConnectionFile>
+   <x:RobustConnect>0</x:RobustConnect>
+   <x:VersionLastEdit>2</x:VersionLastEdit>
+   <x:VersionLastRefresh>2</x:VersionLastRefresh>
+  </x:QuerySource>
+  <x:RefreshInfo>
+   <x:NextId>8</x:NextId>
+   <x:ColumnInfo>
+    <x:Id>1</x:Id>
+    <x:Name>Pilot</x:Name>
+   </x:ColumnInfo>
+   <x:ColumnInfo>
+    <x:Id>6</x:Id>
+    <x:Name>Damage Taken</x:Name>
+   </x:ColumnInfo>
+   <x:ColumnInfo>
+    <x:Id>7</x:Id>
+    <x:Name>Hits Taken</x:Name>
+   </x:ColumnInfo>
+  </x:RefreshInfo>
+ </x:QueryTable>
+</xml><![endif]-->
+</head>
+
+<body link=blue vlink=purple background=image009.jpg>
+
+<table x:str border=0 cellpadding=0 cellspacing=0 width=633 style='border-collapse:
+ collapse;table-layout:fixed;width:475pt'>
+ <col width=64 span=6 style='width:48pt'>
+ <col width=79 style='mso-width-source:userset;mso-width-alt:2889;width:59pt'>
+ <col width=98 style='mso-width-source:userset;mso-width-alt:3584;width:74pt'>
+ <col width=72 style='mso-width-source:userset;mso-width-alt:2633;width:54pt'>
+ <col width=92 style='mso-width-source:userset;mso-width-alt:3364;width:69pt'>
+ <col width=67 style='mso-width-source:userset;mso-width-alt:2450;width:50pt'>
+ <col width=61 style='mso-width-source:userset;mso-width-alt:2230;width:46pt'>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 width=64 style='height:12.75pt;width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td class=xl24 width=64 style='width:48pt'>Rank</td>
+  <td class=xl25 width=79 style='width:59pt'><a name="_24.75.104.48_tvsb3">Pilot</a></td>
+  <td class=xl25 width=98 style='width:74pt'>Damage Taken</td>
+  <td class=xl30 width=72 style='width:54pt'>Hits Taken</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>1</td>
+  <td class=xl27>iceblink</td>
+  <td class=xl27 x:num>-200065</td>
+  <td class=xl31 x:num>1167</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>2</td>
+  <td class=xl27>BlackLotus</td>
+  <td class=xl27 x:num>-146357</td>
+  <td class=xl31 x:num>680</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>3</td>
+  <td class=xl27>Wakko</td>
+  <td class=xl27 x:num>-139339</td>
+  <td class=xl31 x:num>589</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>4</td>
+  <td class=xl27>chimona</td>
+  <td class=xl27 x:num>-131277</td>
+  <td class=xl31 x:num>1028</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>5</td>
+  <td class=xl27>Evil_Nifty</td>
+  <td class=xl27 x:num>-122398</td>
+  <td class=xl31 x:num>454</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>6</td>
+  <td class=xl27>General</td>
+  <td class=xl27 x:num>-108153</td>
+  <td class=xl31 x:num>656</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>7</td>
+  <td class=xl27>2ICE2BME</td>
+  <td class=xl27 x:num>-104971</td>
+  <td class=xl31 x:num>663</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>8</td>
+  <td class=xl27>kensai</td>
+  <td class=xl27 x:num>-102455</td>
+  <td class=xl31 x:num>579</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>9</td>
+  <td class=xl27>vandor</td>
+  <td class=xl27 x:num>-101777</td>
+  <td class=xl31 x:num>395</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>10</td>
+  <td class=xl27>ANThology</td>
+  <td class=xl27 x:num>-99549</td>
+  <td class=xl31 x:num>985</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>11</td>
+  <td class=xl27>skirmisher</td>
+  <td class=xl27 x:num>-96172</td>
+  <td class=xl31 x:num>502</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>12</td>
+  <td class=xl27>KroNiC</td>
+  <td class=xl27 x:num>-94912</td>
+  <td class=xl31 x:num>561</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>13</td>
+  <td class=xl27>Hydrius</td>
+  <td class=xl27 x:num>-91318</td>
+  <td class=xl31 x:num>472</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>14</td>
+  <td class=xl27>Boris</td>
+  <td class=xl27 x:num>-91143</td>
+  <td class=xl31 x:num>485</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>15</td>
+  <td class=xl27>Lt_Timmy</td>
+  <td class=xl27 x:num>-90537</td>
+  <td class=xl31 x:num>337</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>16</td>
+  <td class=xl27>Insyderdu</td>
+  <td class=xl27 x:num>-86545</td>
+  <td class=xl31 x:num>359</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>17</td>
+  <td class=xl27>Chimera</td>
+  <td class=xl27 x:num>-86232</td>
+  <td class=xl31 x:num>375</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>18</td>
+  <td class=xl27>Phoenix42</td>
+  <td class=xl27 x:num>-86030</td>
+  <td class=xl31 x:num>529</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>19</td>
+  <td class=xl27>PIE</td>
+  <td class=xl27 x:num>-85562</td>
+  <td class=xl31 x:num>460</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>20</td>
+  <td class=xl27>Pender</td>
+  <td class=xl27 x:num>-84367</td>
+  <td class=xl31 x:num>427</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>21</td>
+  <td class=xl27>DarthBrooks</td>
+  <td class=xl27 x:num>-82905</td>
+  <td class=xl31 x:num>581</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>22</td>
+  <td class=xl27>eXergo</td>
+  <td class=xl27 x:num>-80979</td>
+  <td class=xl31 x:num>455</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>23</td>
+  <td class=xl27>Uniter</td>
+  <td class=xl27 x:num>-80370</td>
+  <td class=xl31 x:num>223</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>24</td>
+  <td class=xl27>Heratic</td>
+  <td class=xl27 x:num>-79981</td>
+  <td class=xl31 x:num>500</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>25</td>
+  <td class=xl27>Beloved</td>
+  <td class=xl27 x:num>-79404</td>
+  <td class=xl31 x:num>1127</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>26</td>
+  <td class=xl27>Fwiffo</td>
+  <td class=xl27 x:num>-78959</td>
+  <td class=xl31 x:num>354</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>27</td>
+  <td class=xl27>Chino</td>
+  <td class=xl27 x:num>-78663</td>
+  <td class=xl31 x:num>349</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>28</td>
+  <td class=xl27>David</td>
+  <td class=xl27 x:num>-76666</td>
+  <td class=xl31 x:num>362</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>29</td>
+  <td class=xl27>LordWilli</td>
+  <td class=xl27 x:num>-76317</td>
+  <td class=xl31 x:num>389</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>30</td>
+  <td class=xl27>Abscura</td>
+  <td class=xl27 x:num>-76030</td>
+  <td class=xl31 x:num>441</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>31</td>
+  <td class=xl27>Djinn</td>
+  <td class=xl27 x:num>-74481</td>
+  <td class=xl31 x:num>332</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>32</td>
+  <td class=xl27>misamisa</td>
+  <td class=xl27 x:num>-73682</td>
+  <td class=xl31 x:num>366</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>33</td>
+  <td class=xl27>EwokDude</td>
+  <td class=xl27 x:num>-71231</td>
+  <td class=xl31 x:num>262</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>34</td>
+  <td class=xl27>HelBomber</td>
+  <td class=xl27 x:num>-70219</td>
+  <td class=xl31 x:num>358</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>35</td>
+  <td class=xl27>SniperDS</td>
+  <td class=xl27 x:num>-67102</td>
+  <td class=xl31 x:num>428</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>36</td>
+  <td class=xl27>StayFrosty</td>
+  <td class=xl27 x:num>-65582</td>
+  <td class=xl31 x:num>542</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>37</td>
+  <td class=xl27>Krobar</td>
+  <td class=xl27 x:num>-65103</td>
+  <td class=xl31 x:num>344</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>38</td>
+  <td class=xl27>mateos</td>
+  <td class=xl27 x:num>-64444</td>
+  <td class=xl31 x:num>218</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>39</td>
+  <td class=xl27>Morlock</td>
+  <td class=xl27 x:num>-63256</td>
+  <td class=xl31 x:num>282</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>40</td>
+  <td class=xl27>Legion</td>
+  <td class=xl27 x:num>-62655</td>
+  <td class=xl31 x:num>265</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>41</td>
+  <td class=xl27>Wolfstein</td>
+  <td class=xl27 x:num>-59735</td>
+  <td class=xl31 x:num>233</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>42</td>
+  <td class=xl27>Galgaron</td>
+  <td class=xl27 x:num>-57674</td>
+  <td class=xl31 x:num>631</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>43</td>
+  <td class=xl27>Bebop</td>
+  <td class=xl27 x:num>-57351</td>
+  <td class=xl31 x:num>443</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>44</td>
+  <td class=xl27>Nelly</td>
+  <td class=xl27 x:num>-57049</td>
+  <td class=xl31 x:num>308</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>45</td>
+  <td class=xl27>whykt</td>
+  <td class=xl27 x:num>-55421</td>
+  <td class=xl31 x:num>313</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>46</td>
+  <td class=xl27>Pjmaster</td>
+  <td class=xl27 x:num>-55262</td>
+  <td class=xl31 x:num>400</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>47</td>
+  <td class=xl27>faulcon</td>
+  <td class=xl27 x:num>-54985</td>
+  <td class=xl31 x:num>372</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>48</td>
+  <td class=xl27>B3ANBAG</td>
+  <td class=xl27 x:num>-53995</td>
+  <td class=xl31 x:num>411</td>
+ </tr>
+ <tr height=17 style='height:12.75pt'>
+  <td height=17 colspan=5 style='height:12.75pt;mso-ignore:colspan'></td>
+  <td class=xl26 x:num>49</td>
+  <td class=xl27>Obsidian</td>
+  <td class=xl27 x:num>-52102</td>
+  <td class=xl31 x:num>327</td>
+ </tr>
+ <tr height=18 style='height:13.5pt'>
+  <td height=18 colspan=5 style='height:13.5pt;mso-ignore:colspan'></td>
+  <td class=xl28 x:num>50</td>
+  <td class=xl32>moonsee</td>
+  <td class=xl32 x:num>-50818</td>
+  <td class=xl33 x:num>264</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=79 style='width:59pt'></td>
+  <td width=98 style='width:74pt'></td>
+  <td width=72 style='width:54pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</body>
+
+</html>
