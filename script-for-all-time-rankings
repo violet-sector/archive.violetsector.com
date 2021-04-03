@@ -1,0 +1,40 @@
+require(__DIR__.'/../includes/bootstrap.php');
+$conn = new DatabaseConnection();
+
+$rankings = array();
+
+for ($i = 0; $i <= 44; $i++)
+{
+	$conn->query("USE tvs_stats$i;");
+	$conn->query("UPDATE tvs_users set phpbb_user_id = 471 where phpbb_user_id = 66");
+
+
+	$resultset = $conn->query('SELECT tvs_users.*, phpbb_users.username FROM tvs_users, phpbb_users WHERE tvs_users.phpbb_user_id = phpbb_users.user_id AND phpbb_user_id <> 1');
+	$result_array = $resultset->fetch_all(MYSQLI_ASSOC);
+
+	foreach ($result_array as $entry)
+	{
+		if (isset($rankings[$entry['phpbb_user_id']]['total_score']))
+		{
+			$rankings[$entry['phpbb_user_id']]['total_score'] += $entry['total_score'] + $entry['score'];
+			$rankings[$entry['phpbb_user_id']]['deaths'] += $entry['deaths'];
+			++$rankings[$entry['phpbb_user_id']]['games_played'];
+			$rankings[$entry['phpbb_user_id']]['kills'] += $entry['kills'];
+		}
+
+		else
+		{
+			$rankings[$entry['phpbb_user_id']]['username'] = $entry['username'];
+			$rankings[$entry['phpbb_user_id']]['total_score'] = ($entry['total_score'] + $entry['score']);
+			$rankings[$entry['phpbb_user_id']]['games_played'] = 1;
+			$rankings[$entry['phpbb_user_id']]['kills'] = $entry['kills'];
+			$rankings[$entry['phpbb_user_id']]['deaths'] = $entry['deaths'];
+		}
+	}
+}
+
+$score = array_column($rankings, 'total_score');
+
+array_multisort($score, SORT_DESC, $rankings);
+
+die(json_encode($rankings));
